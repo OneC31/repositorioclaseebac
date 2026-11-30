@@ -19,11 +19,9 @@ public class EjerciciosFunciones : MonoBehaviour
         HashSet<int> sinRepetidos = QuitarRepetidos(conRepetidos);
         Debug.Log("Ej3 numeros: " + string.Join(", ", sinRepetidos));   // 3, 5, 8, 1
 
-        List<string> frutas = new List<string> { "mango", "pera", "mango", "uva", "pera" };
-        HashSet<string> frutasUnicas = QuitarRepetidos(frutas);
-        Debug.Log("Ej3 strings: " + string.Join(", ", frutasUnicas));   // mango, pera, uva
+       
     
-         // ---------- Prueba ejercicio 4 (dentro de Start) ----------
+         // Prueba ejercicio 4
         Stack<string> pila = new Stack<string>();
         pila.Push("uno");
         pila.Push("dos");
@@ -36,7 +34,7 @@ public class EjerciciosFunciones : MonoBehaviour
         List<int> lista = new List<int>();
         for (int i = 0; i < tamaño; i++)
         {
-            lista.Add(Random.Range(rangoInferior, rangoSuperior + 1));   // +1 para incluir el superior
+            lista.Add(Random.Range(rangoInferior, rangoSuperior + 1));   
         }
         return lista;
     }
@@ -50,7 +48,7 @@ public class EjerciciosFunciones : MonoBehaviour
         return copia;
     }
 
-    // Ejercicio 3: quitar repetidos usando Contains (sirve para números y strings)
+    // Ejercicio 3: quitar repetidos usando Contains 
     public HashSet<T> QuitarRepetidos<T>(List<T> lista)
     {
         HashSet<T> resultado = new HashSet<T>();
@@ -72,17 +70,17 @@ public class EjerciciosFunciones : MonoBehaviour
     Debug.Log("--- Contenido de la pila ---");
     while (pila.Count > 0)
     {
-        string elemento = pila.Peek();   // mira el de arriba sin sacarlo
+        string elemento = pila.Peek();  
         Debug.Log(elemento);
-        cola.Enqueue(elemento);          // lo copia a la cola
-        pila.Pop();                      // ahora sí lo saca de la pila
+        cola.Enqueue(elemento);       
+        pila.Pop();                      
     }
 
     Debug.Log("--- Contenido de la cola ---");
     while (cola.Count > 0)
     {
-        Debug.Log(cola.Peek());          // mira el primero sin sacarlo
-        cola.Dequeue();                  // lo saca de la cola
+        Debug.Log(cola.Peek());         
+        cola.Dequeue();                  
     }
 }
 }
